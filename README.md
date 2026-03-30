@@ -1,1 +1,1 @@
-# roadmap-ai-solutions-architect 
+1 repositorio
